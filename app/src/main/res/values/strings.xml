@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BuildForge</string>
+    <string name="subtitle">رفع ZIP وبناء APK تلقائياً عبر GitHub Actions</string>
+    <string name="token_section_title">الربط المباشر بـ GitHub</string>
+    <string name="client_id_hint">OAuth Client ID (يبدأ بـ Ov23...)</string>
+    <string name="client_secret_hint">OAuth Client Secret (اختياري مع GitHub App)</string>
+    <string name="btn_login_github">تسجيل الدخول عبر GitHub (تلقائي بدون كود)</string>
+    <string name="token_hint">أو أدخل Personal Access Token (احتياطي)</string>
+    <string name="btn_save_token">حفظ التوكن مشفراً</string>
+    <string name="btn_delete_token">تسجيل خروج</string>
+    <string name="upload_section_title">رفع مشروع ZIP وبناء APK تلقائياً</string>
+    <string name="repo_name_hint">اسم المستودع الجديد (اختياري)</string>
+    <string name="private_repo_label">مستودع خاص (Private)</string>
+    <string name="btn_upload_and_build">رفع ملف ZIP وبدء بناء APK</string>
+    <string name="btn_download_apk">تنزيل وتثبيت</string>
+    <string name="btn_save_apk">حفظ APK</string>
+    <string name="btn_refresh_repos">تحديث المشاريع</string>
+    <string name="filter_app_only">تطبيقات فقط</string>
+    <string name="filter_all">الكل</string>
+    <string name="repos_section_title">المستودعات</string>
+    <string name="runs_section_title">عمليات البناء (Actions)</string>
+    <string name="tools_section_title">أدوات ZIP و APK المحلية</string>
+    <string name="btn_pick_zip">اختيار أرشيف ZIP واستخراج APK محلياً</string>
+    <string name="btn_stop_watch">إيقاف المتابعة</string>
+    <string name="keep_screen_on">إبقاء الشاشة مضاءة</string>
+    <string name="lang_toggle">EN</string>
+    <string name="btn_watch">متابعة</string>
+    <string name="btn_install_artifact">تنزيل</string>
+    <string name="status_idle">جاهز — اربط حساب GitHub ثم ارفع ملف ZIP</string>
+    <string name="token_saved">تم حفظ التوكن مشفراً في AndroidKeyStore</string>
+    <string name="token_deleted">تم تسجيل الخروج وحذف التوكن</string>
+    <string name="token_missing">يرجى ربط حساب GitHub أولاً</string>
+    <string name="client_id_missing">يرجى إدخال OAuth Client ID الخاص بتطبيق GitHub</string>
+    <string name="watch_started">بدأت متابعة البناء في الخلفية</string>
+    <string name="watch_stopped">تم إيقاف خدمة المتابعة</string>
+    <string name="apk_saved_downloads">تم حفظ ملف APK في مجلد التنزيلات</string>
+</resources>

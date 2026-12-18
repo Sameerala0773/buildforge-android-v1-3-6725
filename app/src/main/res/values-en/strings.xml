@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BuildForge</string>
+    <string name="subtitle">Upload ZIP &amp; Auto-Build APK via GitHub Actions</string>
+    <string name="token_section_title">Direct GitHub Sign-In</string>
+    <string name="client_id_hint">OAuth Client ID (starts with Ov23...)</string>
+    <string name="client_secret_hint">OAuth Client Secret (optional for GitHub App)</string>
+    <string name="btn_login_github">Sign in with GitHub (No Code)</string>
+    <string name="token_hint">Or enter Personal Access Token (fallback)</string>
+    <string name="btn_save_token">Save Encrypted Token</string>
+    <string name="btn_delete_token">Sign out</string>
+    <string name="upload_section_title">Upload ZIP Project &amp; Build APK</string>
+    <string name="repo_name_hint">New repository name (optional)</string>
+    <string name="private_repo_label">Private Repository</string>
+    <string name="btn_upload_and_build">Upload ZIP &amp; Start APK Build</string>
+    <string name="btn_download_apk">Download &amp; Install</string>
+    <string name="btn_save_apk">Save APK</string>
+    <string name="btn_refresh_repos">Refresh Repos</string>
+    <string name="filter_app_only">Apps Only</string>
+    <string name="filter_all">All</string>
+    <string name="repos_section_title">Repositories</string>
+    <string name="runs_section_title">Workflow Runs (Actions)</string>
+    <string name="tools_section_title">Local ZIP &amp; APK Tools</string>
+    <string name="btn_pick_zip">Pick ZIP &amp; Extract APK Locally</string>
+    <string name="btn_stop_watch">Stop Watch</string>
+    <string name="keep_screen_on">Keep screen on</string>
+    <string name="lang_toggle">AR</string>
+    <string name="btn_watch">Watch</string>
+    <string name="btn_install_artifact">Download</string>
+    <string name="status_idle">Ready — connect GitHub then upload a ZIP</string>
+    <string name="token_saved">Token encrypted &amp; saved in AndroidKeyStore</string>
+    <string name="token_deleted">Signed out and token deleted</string>
+    <string name="token_missing">Please connect your GitHub account first</string>
+    <string name="client_id_missing">Please enter your GitHub OAuth Client ID</string>
+    <string name="watch_started">Background build tracking started</string>
+    <string name="watch_stopped">Build tracking service stopped</string>
+    <string name="apk_saved_downloads">APK saved to Downloads folder</string>
+</resources>
